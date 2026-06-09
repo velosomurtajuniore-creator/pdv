@@ -1,0 +1,6 @@
+{
+  "name": "Ponto do Vinil",
+  "description": "Calculadora de precos de comunicacao visual com historico local e personalizacao.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
